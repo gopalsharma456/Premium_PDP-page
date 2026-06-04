@@ -1,0 +1,79 @@
+.card {
+  margin-top: 40px;
+  background: #fffdf9;
+  border: 1px solid #ebe4da;
+  border-radius: 24px;
+  padding: 24px;
+  display: grid;
+  gap: 20px;
+}
+
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.tab {
+  min-height: 44px;
+  padding: 0 18px;
+  border: 1px solid #ded7ce;
+  border-radius: 999px;
+  background: #fff;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.activeTab {
+  border-color: #1f5c4a;
+  background: #eef6f1;
+}
+
+.description {
+  margin: 0;
+  color: #2b2825;
+}
+
+.specTable {
+  width: 100%;
+  border-collapse: collapse;
+
+  th,
+  td {
+    text-align: left;
+    padding: 12px 0;
+    border-bottom: 1px solid #eee6dc;
+  }
+
+  th {
+    width: 220px;
+    color: #60584f;
+  }
+}
+
+.reviewsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.reviewCard {
+  border: 1px solid #eee6dc;
+  border-radius: 18px;
+  padding: 18px;
+  background: #fff;
+  display: grid;
+  gap: 10px;
+
+  h3,
+  p,
+  small {
+    margin: 0;
+  }
+}
+
+@media (max-width: 767px) {
+  .reviewsGrid {
+    grid-template-columns: 1fr;
+  }
+}

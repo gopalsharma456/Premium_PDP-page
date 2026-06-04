@@ -1,0 +1,173 @@
+.card {
+  background: #fffdf9;
+  border: 1px solid #ebe4da;
+  border-radius: 24px;
+  padding: 24px;
+  display: grid;
+  gap: 20px;
+}
+
+.eyebrow {
+  margin: 0;
+  color: #6a645d;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.78rem;
+}
+
+.title {
+  margin: 0;
+  font-size: clamp(2rem, 3vw, 2.75rem);
+  line-height: 1.05;
+}
+
+.priceRow {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.salePrice {
+  color: #b42318;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.originalPrice {
+  color: #6a6a6a;
+  text-decoration: line-through;
+}
+
+.label {
+  margin: 0 0 12px;
+  font-weight: 600;
+}
+
+.swatches {
+  display: flex;
+  gap: 12px;
+}
+
+.swatch {
+  width: 36px;
+  height: 36px;
+  border-radius: 999px;
+  margin-right: 10px;
+  border: 2px solid transparent;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.12);
+  cursor: pointer;
+}
+
+.swatchActive {
+  outline: 2px solid #1f5c4a;
+  outline-offset: 3px;
+}
+
+.sizeGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.sizeButton {
+  display: grid;
+  gap: 4px;
+  padding: 14px;
+  text-align: left;
+  border-radius: 16px;
+  border: 1px solid #d8d0c6;
+  background: #fff;
+  cursor: pointer;
+
+  span {
+    font-weight: 700;
+  }
+}
+
+.activeSize {
+  border-color: #1f5c4a;
+  background: #f0f7f3;
+}
+
+.disabledSize {
+  background: #efefef;
+  color: #858585;
+  cursor: not-allowed;
+}
+
+.metaRow {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 0 14px;
+  border-radius: 999px;
+  background: #eef6f1;
+  color: #1f5c4a;
+  font-weight: 600;
+}
+
+.soldOut {
+  background: #f1eded;
+  color: #866a6a;
+}
+
+.muted {
+  margin: 0;
+  color: #5f5a54;
+}
+
+.qtyRow {
+  display: flex;
+}
+
+.qtyPicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  border: 1px solid #d7d0c7;
+  border-radius: 999px;
+  padding: 8px 12px;
+
+  button {
+    width: 40px;
+    height: 40px;
+    border-radius: 999px;
+    border: none;
+    background: #efe9e0;
+    cursor: pointer;
+  }
+
+  button:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+  }
+}
+
+.cta {
+  min-height: 52px;
+  border: none;
+  border-radius: 999px;
+  background: #1f5c4a;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.cta:disabled {
+  background: #c8c3bc;
+  cursor: not-allowed;
+}
+
+.errorText {
+  margin: 0;
+  color: #b42318;
+}

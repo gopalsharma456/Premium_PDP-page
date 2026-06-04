@@ -1,0 +1,35 @@
+.page {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 32px 20px 64px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: 40px;
+  align-items: start;
+}
+
+.card {
+  background: #fffdf9;
+  border: 1px solid #ebe4da;
+  border-radius: 24px;
+  padding: 24px;
+}
+
+.error {
+  color: #8c2f25;
+  background: #fff3f1;
+}
+
+@media (max-width: 767px) {
+  .page {
+    padding: 16px 16px 40px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
